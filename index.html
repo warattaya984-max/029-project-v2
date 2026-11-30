@@ -1,0 +1,211 @@
+
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>หน้าแรก | เที่ยวบ้านเรา</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.gallery {
+    text-align: center;
+    margin: 30px auto;
+    max-width: 1000px;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.slider-window {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slider-track img {
+    min-width: 100%;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ตกแต่งลูกศร */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255,255,255,0.85);
+    color: #444;
+
+    border: 2px solid white;
+    border-radius: 50%;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    cursor: pointer;
+    z-index: 2;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+
+    transition: all 0.3s ease;
+}
+
+/* เอฟเฟกต์เมื่อชี้ลูกศร */
+.arrow:hover {
+    background: #e89b45;
+    color: white;
+    border-color: #e89b45;
+
+    transform: translateY(-50%) scale(1.15);
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.35);
+}
+
+/* เอฟเฟกต์เมื่อกด */
+.arrow:active {
+    transform: translateY(-50%) scale(0.9);
+}
+
+.left {
+    left: 15px;
+}
+
+.right {
+    right: 15px;
+}
+
+/* โทรศัพท์ */
+@media (max-width: 600px) {
+    .slider-track img {
+        height: 250px;
+    }
+
+    .arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<p class="site-name">เที่ยวบ้านเรา</p>
+
+<nav aria-label="เมนูหลัก">
+<ul>
+<li><a href="index.html">หน้าแรก</a></li>
+<li><a href="places.html">ที่เที่ยว</a></li>
+<li><a href="food.html">อาหาร</a></li>
+<li><a href="plan.html">วางแผนที่เที่ยว</a></li>
+<li><a href="travel.html">ข้อมูลการเดินทาง</a></li>
+<li><a href="login.html">เข้าสู่ระบบ</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<h1>เที่ยวบ้านเราในหนึ่งวัน</h1>
+
+<section class="gallery">
+
+<h2>แกลลอรี่ภาพท่องเที่ยว</h2>
+
+<div class="slider">
+
+<button class="arrow left" onclick="moveSlide(-1)">
+&#10094;
+</button>
+
+<div class="slider-window">
+<div class="slider-track" id="sliderTrack">
+
+<img src="images/aomanow.jpg" alt="อ่าวมะนาว">
+<img src="images/Kaow.jpg" alt="เขาช่องกระจก">
+<img src="images/KLM.jpg" alt="ภาพท่องเที่ยว">
+<img src="images/lukmuang.jpg" alt="ศาลหลักเมือง">
+<img src="images/sapanpla.jpg" alt="สะพานสราญวิถี">
+
+</div>
+</div>
+
+<button class="arrow right" onclick="moveSlide(1)">
+&#10095;
+</button>
+
+</div>
+</section>
+
+<script>
+let currentSlide = 0;
+
+const track = document.getElementById("sliderTrack");
+const images = track.querySelectorAll("img");
+
+function moveSlide(direction) {
+
+    currentSlide += direction;
+
+    if (currentSlide < 0) {
+        currentSlide = images.length - 1;
+    }
+
+    if (currentSlide >= images.length) {
+        currentSlide = 0;
+    }
+
+    track.style.transform =
+        `translateX(-${currentSlide * 100}%)`;
+}
+
+// เลื่อนรูปภาพอัตโนมัติทุก 3 วินาที
+setInterval(function() {
+    moveSlide(1);
+}, 3000);
+
+</script>
+
+<p>ชวนเดินตลาด ชิมอาหารพื้นถิ่น และพักชมวิวในชุมชน</p>
+
+<section class="card">
+
+<h2>เริ่มจากจุดสนใจ</h2>
+
+<p>เลือกสถานที่ที่อยากไป แล้วจัดเส้นทางให้เหมาะกับเวลาของคุณ</p>
+
+<a class="button" href="places.html">ดูแหล่งท่องเที่ยว</a>
+
+</section>
+
+</main>
+
+<footer>
+<p>029 วรัทยา | ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ</p>
+</footer>
+
+</body>
+</html>

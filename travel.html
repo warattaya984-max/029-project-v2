@@ -1,0 +1,123 @@
+
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ข้อมูลการเดินทาง | เที่ยวบ้านเรา</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.travel-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.travel-card img {
+    width: 280px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.travel-card .content {
+    flex: 1;
+}
+
+.travel-card h2 {
+    margin-top: 0;
+}
+
+@media (max-width: 600px) {
+    .travel-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .travel-card img {
+        width: 100%;
+        height: 210px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<p class="site-name">เที่ยวบ้านเรา</p>
+
+<nav aria-label="เมนูหลัก">
+<ul>
+<li><a href="index.html">หน้าแรก</a></li>
+<li><a href="places.html">ที่เที่ยว</a></li>
+<li><a href="food.html">อาหาร</a></li>
+<li><a href="plan.html">วางแผนที่เที่ยว</a></li>
+<li><a href="travel.html">ข้อมูลการเดินทาง</a></li>
+<li><a href="login.html">เข้าสู่ระบบ</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<h1>ข้อมูลการเดินทาง</h1>
+<p>เตรียมตัวให้พร้อมก่อนออกเดินทาง</p>
+
+<!-- การเดินทางด้วยรถยนต์ -->
+<section class="card travel-card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800"
+alt="รถยนต์">
+
+<div class="content">
+<h2>การเดินทางด้วยรถยนต์</h2>
+<p>
+สามารถเดินทางด้วยรถยนต์ส่วนตัว สะดวกต่อการแวะเที่ยวตามสถานที่ต่าง ๆ
+สามารถกำหนดเวลาเดินทางและเลือกเส้นทางได้ตามต้องการ
+</p>
+</div>
+</section>
+
+<!-- การเดินทางด้วยรถโดยสาร -->
+<section class="card travel-card">
+<img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=800"
+alt="รถโดยสาร">
+
+<div class="content">
+<h2>การเดินทางด้วยรถโดยสาร</h2>
+<p>
+สามารถใช้บริการรถโดยสารสาธารณะ เพื่อเดินทางมายังชุมชน
+และสถานที่ท่องเที่ยวต่าง ๆ ได้ เป็นอีกหนึ่งทางเลือกสำหรับผู้ที่ไม่มีรถยนต์ส่วนตัว
+</p>
+</div>
+</section>
+
+<!-- ข้อควรเตรียมก่อนเดินทาง -->
+<section class="card travel-card">
+<img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800"
+alt="อุปกรณ์เตรียมตัวเดินทาง">
+
+<div class="content">
+<h2>ข้อควรเตรียมก่อนเดินทาง</h2>
+<p>
+ควรเตรียมโทรศัพท์มือถือ น้ำดื่ม หมวกกันแดด
+แว่นกันแดด และสิ่งของจำเป็นส่วนตัว
+รวมถึงตรวจสอบสภาพอากาศและวางแผนเส้นทางก่อนออกเดินทาง
+</p>
+</div>
+</section>
+
+<a class="button" href="index.html">กลับหน้าแรก</a>
+
+</main>
+
+<footer>
+<p>029 วรัทยา | ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เข้าสู่ระบบ | เที่ยวบ้านเรา</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+<header>
+    <p class="site-name">เที่ยวบ้านเรา</p>
+
+    <nav aria-label="เมนูหลัก">
+        <ul>
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="places.html">ที่เที่ยว</a></li>
+            <li><a href="food.html">อาหาร</a></li>
+            <li><a href="plan.html">วางแผนที่เที่ยว</a></li>
+            <li><a href="travel.html">ข้อมูลการเดินทาง</a></li>
+            <li><a href="login.html">เข้าสู่ระบบ</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main class="login-container">
+
+    <h1>เข้าสู่ระบบ</h1>
+    <p class="login-subtitle">ยินดีต้อนรับสู่เว็บไซต์เที่ยวบ้านเรา</p>
+
+    <form action="#" method="post">
+
+        <label for="username">ชื่อผู้ใช้</label>
+        <input type="text" id="username" name="username"
+        placeholder="กรอกชื่อผู้ใช้" required>
+
+        <label for="password">รหัสผ่าน</label>
+
+        <div class="password-box">
+            <input type="password" id="password" name="password"
+            placeholder="กรอกรหัสผ่าน" required>
+
+            <button type="button" onclick="togglePassword()">
+                แสดง
+            </button>
+        </div>
+
+        <label for="role">ประเภทผู้ใช้งาน</label>
+
+        <select id="role" name="role">
+            <option value="user">สมาชิก (User)</option>
+            <option value="admin">ผู้ดูแลระบบ (Admin)</option>
+        </select>
+
+        <button type="submit" class="login-button">
+            เข้าสู่ระบบ
+        </button>
+
+    </form>
+
+    <div class="login-info">
+        <p><strong>บัญชีทดลองสำหรับฝึกปฏิบัติ</strong></p>
+        <p>Admin: admin / admin123</p>
+        <p>User: user / user123</p>
+        <p>เลือกประเภทผู้ใช้ให้ตรงกับบัญชีที่ใช้เข้าสู่ระบบ</p>
+    </div>
+
+</main>
+
+<script>
+function togglePassword() {
+    const password = document.getElementById("password");
+
+    if (password.type === "password") {
+        password.type = "text";
+    } else {
+        password.type = "password";
+    }
+}
+</script>
+
+</body>
+</html>

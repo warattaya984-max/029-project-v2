@@ -1,0 +1,372 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff4e8, #fce5d0, #fff8ef);
+    color: #66594f;
+    line-height: 1.7;
+}
+
+/* ส่วนหัวเว็บไซต์ */
+header {
+    background: linear-gradient(135deg, #f2c9a5, #f8dfc5);
+    color: #805d43;
+    padding: 18px 25px;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.site-name {
+    font-size: 27px;
+    font-weight: bold;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/* เมนูนำทาง */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+    margin: 12px 0 0;
+}
+
+nav a {
+    color: #805d43;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #fff1e2;
+    color: #c88752;
+}
+
+/* เนื้อหาหลัก */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #fff5eb;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px #c8875215;
+}
+
+h1, h2 {
+    color: #c88752;
+    font-weight: bold;
+}
+
+h3 {
+    color: #d49b6d;
+}
+
+/* กล่องเนื้อหา */
+.card {
+    background-color: #fffefa;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #00000010;
+}
+
+.card h2 {
+    color: #c88752;
+}
+
+/* ปุ่ม */
+.button {
+    display: inline-block;
+    background-color: #eab98f;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #d99b6c;
+    color: white;
+}
+
+/* ส่วนท้ายเว็บไซต์ */
+footer {
+    background: linear-gradient(135deg, #f3ddc7, #f8e6d5);
+    color: #805d43;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* แกลลอรี่ภาพ */
+.gallery {
+    margin: 35px auto;
+    text-align: center;
+    background-color: #fcebdc;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.gallery h2 {
+    color: #c88752;
+    margin-bottom: 20px;
+}
+
+/* กล่องสไลด์ */
+.slider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 950px;
+    margin: auto;
+}
+
+/* หน้าต่างแสดงรูป */
+.slider-window {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px #00000015;
+}
+
+/* แถวรูปภาพ */
+.slider-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+/* รูปภาพ */
+.slider-track img {
+    width: 100%;
+    flex: 0 0 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+/* ปุ่มลูกศร */
+.arrow {
+    background: #edc39f;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 21px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: 0.3s;
+    box-shadow: 0 3px 8px #00000015;
+}
+
+.arrow:hover {
+    background: #d99b6c;
+    transform: scale(1.08);
+}
+
+/* รูปภาพสถานที่ท่องเที่ยว */
+.place-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* กล่องสถานที่ */
+.place-card {
+    background-color: #fffefa;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #00000012;
+    transition: 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px #00000018;
+}
+
+/* จัดเรียงรูปภาพ 2 คอลัมน์ */
+.place-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* หัวข้อวางแผนเที่ยว */
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+    background-color: #fcebdc;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* กล่องแผนเที่ยว */
+.plan-card {
+    display: flex;
+    background: #fffefa;
+    margin: 25px 0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #00000012;
+    transition: 0.3s;
+}
+
+.plan-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px #00000018;
+}
+
+/* รูปภาพแผนเที่ยว */
+.plan-card img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* รายละเอียดแผนเที่ยว */
+.plan-info {
+    padding: 15px 20px;
+}
+
+.plan-info h2 {
+    color: #c88752;
+    text-align: left;
+    font-size: 20px;
+}
+
+.plan-info h3 {
+    color: #d99b6c;
+}
+
+.plan-info p {
+    line-height: 1.8;
+}
+
+/* กล่องเข้าสู่ระบบ */
+.login-container {
+    width: 380px;
+    max-width: calc(100% - 40px);
+    margin: 50px auto;
+    padding: 35px;
+    background: #fffefa;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px #00000012;
+    text-align: center;
+}
+
+.login-container h1 {
+    color: #c88752;
+}
+
+.login-container p {
+    color: #8b7c70;
+}
+
+/* ช่องกรอกข้อมูล */
+.login-container label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #b77d4e;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ead9c8;
+    border-radius: 9px;
+    background-color: #fffaf5;
+    outline: none;
+    transition: 0.3s;
+}
+
+.login-container input:focus {
+    border-color: #eab98f;
+    box-shadow: 0 0 0 3px #eab98f30;
+}
+
+/* ปุ่มเข้าสู่ระบบ */
+.login-container button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #eab98f;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background: #d99b6c;
+}
+
+.login-container a {
+    color: #c88752;
+    text-decoration: none;
+}
+
+.login-container a:hover {
+    color: #a96f43;
+}
+
+/* ข้อความแจ้งเตือน */
+#message {
+    color: #cf8870;
+    margin-top: 15px;
+}
+
+/* รองรับโทรศัพท์ */
+@media screen and (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    main {
+        padding: 15px;
+        margin: 15px;
+    }
+
+    .place-container {
+        grid-template-columns: 1fr;
+    }
+
+    .place-card img {
+        height: 220px;
+    }
+
+    .plan-card {
+        flex-direction: column;
+    }
+
+    .plan-card img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .slider-track img {
+        height: 230px;
+    }
+
+    .arrow {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+}
